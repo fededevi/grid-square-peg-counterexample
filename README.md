@@ -52,5 +52,6 @@ assistance (Claude). Three independent programs agree on the numbers.
 
 ## License and citation
 
-MIT License, see `LICENSE`. If you use this work, please cite it as given in `LICENSE` and
+License: CC BY 4.0 (Creative Commons Attribution), see `LICENSE`. You may use and change this work
+if you give credit. Cite it as given in `LICENSE` and
 `CITATION.cff`: Federico Devigili, "A counterexample to Conjecture C of Pettersson, Tverberg and Östergård", 2026, https://github.com/fededevi/grid-square-peg-counterexample.
