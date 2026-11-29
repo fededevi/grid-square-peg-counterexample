@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A counterexample to Conjecture C of Pettersson, Tverberg and Östergård"
+type: software
+authors:
+  - family-names: Devigili
+    given-names: Federico
+date-released: 2026-11-29
+url: "https://github.com/fededevi/grid-square-peg-counterexample"
+repository-code: "https://github.com/fededevi/grid-square-peg-counterexample"
+license: MIT

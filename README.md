@@ -49,3 +49,8 @@ The shape comes from the three-room polygons of A. Paloviita (2026 preprint), wh
 peg conjecture of R. Schwartz. Grid curves inside these polygons violate Conjecture C; the curve
 above is a reduced example found by computer search. The search and the checks were done with AI
 assistance (Claude). Three independent programs agree on the numbers.
+
+## License and citation
+
+MIT License, see `LICENSE`. If you use this work, please cite it as given in `LICENSE` and
+`CITATION.cff`: Federico Devigili, "A counterexample to Conjecture C of Pettersson, Tverberg and Östergård", 2026, https://github.com/fededevi/grid-square-peg-counterexample.
